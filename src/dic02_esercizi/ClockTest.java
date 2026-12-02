@@ -4,14 +4,14 @@ public class ClockTest {
 
 	public static void main(String[] args) {
 		
-		Clock myClock = new Clock();
-		myClock.currentTime = 6.15;
-		// myClock.currentTime = 13.41;
-		// myClock.currentTime = 21.59;
-		// myClock.currentTime = 23.12;
-		// myClock.currentTime = 1.27;
+		Clock myClock = new Clock();		
+		// myClock.currentTime = 615;
+		// myClock.currentTime = 1341;
+		// myClock.currentTime = 2159;
+		// myClock.currentTime = 2312;
+		// myClock.currentTime = 127;
 		// myClock.currentTime = 24;
-		// myClock.currentTime = 15.65;
+		 myClock.currentTime = 1565;
 		myClock.displayPartOfDay();
 
 	}

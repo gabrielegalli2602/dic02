@@ -2,11 +2,12 @@ package dic02_esercizi;
 
 public class Clock {
 
-	double currentTime;
-	int ore = (int)currentTime;
-	double minuti = currentTime-ore;
+	int currentTime;
 	
 	public void displayPartOfDay() {
+		
+		int ore = currentTime/100;
+		int minuti = currentTime%100;
 		
 		if (ore < 0 || ore > 23 || minuti < 0 || minuti > 59) {
 			
@@ -25,7 +26,6 @@ public class Clock {
 						System.out.println("Sera");
 			
 					}	else {
-			
 							System.out.println("Notte");
 			
 						}
