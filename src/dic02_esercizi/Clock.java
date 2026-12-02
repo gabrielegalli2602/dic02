@@ -3,29 +3,31 @@ package dic02_esercizi;
 public class Clock {
 
 	double currentTime;
+	int ore = (int)currentTime;
+	double minuti = currentTime-ore;
 	
 	public void displayPartOfDay() {
 		
-		if (currentTime >= 6 && currentTime <= 11.59) {
+		if (ore < 0 || ore > 23 || minuti < 0 || minuti > 59) {
 			
-			System.out.println("Mattina");
+			System.out.println("L'orario fornito è errato");
 			
-		}	else if (currentTime >= 12 && currentTime <= 17.59) {
+		}	else if (ore >= 6 && ore < 12) {
 			
-				System.out.println("Pomeriggio");
+				System.out.println("Mattina");
 			
-			}	else if (currentTime >= 18 && currentTime <= 22.59) {
+			}	else if ( ore >= 12 && ore < 18) {
 			
-					System.out.println("Sera");
+					System.out.println("Pomeriggio");
 			
-				}	else if (currentTime >= 23 && currentTime <= 23.59 || currentTime >= 0 && currentTime <= 5.59) {
+				}	else if (ore >= 18 && ore < 23) {
 			
-						System.out.println("Notte");
+						System.out.println("Sera");
 			
 					}	else {
-						
-							System.out.println("L'orario fornito è errato");
-						
+			
+							System.out.println("Notte");
+			
 						}
 		
 	}

@@ -11,6 +11,7 @@ public class ClockTest {
 		// myClock.currentTime = 23.12;
 		// myClock.currentTime = 1.27;
 		// myClock.currentTime = 24;
+		// myClock.currentTime = 15.65;
 		myClock.displayPartOfDay();
 
 	}
