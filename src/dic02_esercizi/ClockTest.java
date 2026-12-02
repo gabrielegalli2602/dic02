@@ -1,4 +1,4 @@
-package java_dic02_esercizi;
+package dic02_esercizi;
 
 public class ClockTest {
 
